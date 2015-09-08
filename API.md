@@ -6,7 +6,7 @@
 * **[AutoSave](System.AutoSave)**
 * **[VPID](System.VPID)**
 * **[MacAddress](System.MacAddress)**
-  * *(example element in parent array)*
+  (example element in parent array)*
 * **[Name](System.Name)**
   * *(example element in parent array)*
 * **[NativeRate](System.NativeRate)**
