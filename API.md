@@ -6,39 +6,39 @@
 * **[AutoSave](System.AutoSave)**
 * **[VPID](System.VPID)**
 * **[MacAddress](System.MacAddress)**
-  (example element in parent array)*
+   (array)
 * **[Name](System.Name)**
-  * *(example element in parent array)*
+   (array)
 * **[NativeRate](System.NativeRate)**
 * **[SysState](System.SysState)**
 * **[GuiId](System.GuiId)**
-  * *(example element in parent array)*
+   (array)
 * **[MasterResolve](System.MasterResolve)**
-  * *(example element in parent array)*
+   (array)
 * **[SrcMgr](System.SrcMgr)**
-  * *(example element in parent array)*
+   (array)
   * **[SourceCol](System.SrcMgr.SourceCol)**
-    * *(example element in parent array)*
+     (array)
     * **[Source](System.SrcMgr.SourceCol.Source)**
-      * *(example element in parent array)*
+       (array)
       * **[InputCfgIndex](System.SrcMgr.SourceCol.Source.InputCfgIndex)**
       * **[StillIndex](System.SrcMgr.SourceCol.Source.StillIndex)**
       * **[UserKeyIndex](System.SrcMgr.SourceCol.Source.UserKeyIndex)**
       * **[Name](System.SrcMgr.SourceCol.Source.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[SrcType](System.SrcMgr.SourceCol.Source.SrcType)**
       * **[DestIndex](System.SrcMgr.SourceCol.Source.DestIndex)**
       * **[AR](System.SrcMgr.SourceCol.Source.AR)**
       * **[Error](System.SrcMgr.SourceCol.Source.Error)**
       * **[AOIRect](System.SrcMgr.SourceCol.Source.AOIRect)**
-        * *(example element in parent array)*
+         (array)
         * **[HPos](System.SrcMgr.SourceCol.Source.AOIRect.HPos)**
         * **[VPos](System.SrcMgr.SourceCol.Source.AOIRect.VPos)**
         * **[HSize](System.SrcMgr.SourceCol.Source.AOIRect.HSize)**
         * **[VSize](System.SrcMgr.SourceCol.Source.AOIRect.VSize)**
         * **[AR](System.SrcMgr.SourceCol.Source.AOIRect.AR)**
       * **[VideoColor](System.SrcMgr.SourceCol.Source.VideoColor)**
-        * *(example element in parent array)*
+         (array)
         * **[Hue](System.SrcMgr.SourceCol.Source.VideoColor.Hue)**
         * **[Sat](System.SrcMgr.SourceCol.Source.VideoColor.Sat)**
         * **[Bright](System.SrcMgr.SourceCol.Source.VideoColor.Bright)**
@@ -55,49 +55,49 @@
         * **[ColorRange](System.SrcMgr.SourceCol.Source.VideoColor.ColorRange)**
         * **[Mono](System.SrcMgr.SourceCol.Source.VideoColor.Mono)**
   * **[BGSourceCol](System.SrcMgr.BGSourceCol)**
-    * *(example element in parent array)*
+     (array)
     * **[BGSource](System.SrcMgr.BGSourceCol.BGSource)**
-      * *(example element in parent array)*
+       (array)
       * **[InputCfgIndex](System.SrcMgr.BGSourceCol.BGSource.InputCfgIndex)**
       * **[StillIndex](System.SrcMgr.BGSourceCol.BGSource.StillIndex)**
       * **[Name](System.SrcMgr.BGSourceCol.BGSource.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[BGSrcType](System.SrcMgr.BGSourceCol.BGSource.BGSrcType)**
       * **[HOverlap](System.SrcMgr.BGSourceCol.BGSource.HOverlap)**
       * **[VOverlap](System.SrcMgr.BGSourceCol.BGSource.VOverlap)**
       * **[HPos](System.SrcMgr.BGSourceCol.BGSource.HPos)**
       * **[VPos](System.SrcMgr.BGSourceCol.BGSource.VPos)**
       * **[Crop](System.SrcMgr.BGSourceCol.BGSource.Crop)**
-        * *(example element in parent array)*
+         (array)
         * **[CropLeft](System.SrcMgr.BGSourceCol.BGSource.Crop.CropLeft)**
         * **[CropRight](System.SrcMgr.BGSourceCol.BGSource.Crop.CropRight)**
         * **[CropTop](System.SrcMgr.BGSourceCol.BGSource.Crop.CropTop)**
         * **[CropBottom](System.SrcMgr.BGSourceCol.BGSource.Crop.CropBottom)**
   * **[InputCfgCol](System.SrcMgr.InputCfgCol)**
-    * *(example element in parent array)*
+     (array)
     * **[InputCfg](System.SrcMgr.InputCfgCol.InputCfg)**
-      * *(example element in parent array)*
+       (array)
       * **[InputCfgType](System.SrcMgr.InputCfgCol.InputCfg.InputCfgType)**
       * **[InputCfgInputNameId](System.SrcMgr.InputCfgCol.InputCfg.InputCfgInputNameId)**
       * **[Name](System.SrcMgr.InputCfgCol.InputCfg.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[AutoAcqMode](System.SrcMgr.InputCfgCol.InputCfg.AutoAcqMode)**
       * **[Motion](System.SrcMgr.InputCfgCol.InputCfg.Motion)**
       * **[Type3G](System.SrcMgr.InputCfgCol.InputCfg.Type3G)**
       * **[InputCfgVideoStatus](System.SrcMgr.InputCfgCol.InputCfg.InputCfgVideoStatus)**
       * **[FrzMode](System.SrcMgr.InputCfgCol.InputCfg.FrzMode)**
       * **[Config](System.SrcMgr.InputCfgCol.InputCfg.Config)**
-        * *(example element in parent array)*
+         (array)
         * **[Name](System.SrcMgr.InputCfgCol.InputCfg.Config.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[Owner](System.SrcMgr.InputCfgCol.InputCfg.Config.Owner)**
-          * *(example element in parent array)*
+           (array)
         * **[Contact](System.SrcMgr.InputCfgCol.InputCfg.Config.Contact)**
-          * *(example element in parent array)*
+           (array)
         * **[ConnMapOrient](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMapOrient)**
         * **[ConfigStatus](System.SrcMgr.InputCfgCol.InputCfg.Config.ConfigStatus)**
         * **[ConnMap](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap)**
-          * *(example element in parent array)*
+           (array)
           * **[InUse](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap.InUse)**
           * **[VPID](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap.VPID)**
           * **[CardType](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap.CardType)**
@@ -107,11 +107,11 @@
           * **[SlotIndex](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap.SlotIndex)**
           * **[Error](System.SrcMgr.InputCfgCol.InputCfg.Config.ConnMap.Error)**
         * **[VideoFormat](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat)**
-          * *(example element in parent array)*
+           (array)
           * **[Name](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.Name)**
-            * *(example element in parent array)*
+             (array)
           * **[HFreq](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.HFreq)**
-            * *(example element in parent array)*
+             (array)
           * **[HSync](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.HSync)**
           * **[HActive](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.HActive)**
           * **[HFP](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.HFP)**
@@ -122,19 +122,19 @@
           * **[VFP](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VFP)**
           * **[VTotal](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VTotal)**
           * **[PixelClk](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.PixelClk)**
-            * *(example element in parent array)*
+             (array)
           * **[HSP](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.HSP)**
           * **[VSP](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VSP)**
           * **[AR](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.AR)**
           * **[Interlaced](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.Interlaced)**
-            * *(example element in parent array)*
+             (array)
           * **[VFType](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VFType)**
           * **[VFEnum](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VFEnum)**
           * **[VFStdFrom](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VFStdFrom)**
           * **[VFStdNum](System.SrcMgr.InputCfgCol.InputCfg.Config.VideoFormat.VFStdNum)**
-            * *(example element in parent array)*
+             (array)
       * **[VideoColor](System.SrcMgr.InputCfgCol.InputCfg.VideoColor)**
-        * *(example element in parent array)*
+         (array)
         * **[Hue](System.SrcMgr.InputCfgCol.InputCfg.VideoColor.Hue)**
         * **[Sat](System.SrcMgr.InputCfgCol.InputCfg.VideoColor.Sat)**
         * **[Bright](System.SrcMgr.InputCfgCol.InputCfg.VideoColor.Bright)**
@@ -151,40 +151,40 @@
         * **[ColorRange](System.SrcMgr.InputCfgCol.InputCfg.VideoColor.ColorRange)**
         * **[Mono](System.SrcMgr.InputCfgCol.InputCfg.VideoColor.Mono)**
 * **[DestMgr](System.DestMgr)**
-  * *(example element in parent array)*
+   (array)
   * **[AuxDestCol](System.DestMgr.AuxDestCol)**
-    * *(example element in parent array)*
+     (array)
     * **[AuxDest](System.DestMgr.AuxDestCol.AuxDest)**
-      * *(example element in parent array)*
+       (array)
       * **[IsActive](System.DestMgr.AuxDestCol.AuxDest.IsActive)**
       * **[AuxStreamMode](System.DestMgr.AuxDestCol.AuxDest.AuxStreamMode)**
       * **[OutCfgIndex](System.DestMgr.AuxDestCol.AuxDest.OutCfgIndex)**
       * **[PvwLastSrcIndex](System.DestMgr.AuxDestCol.AuxDest.PvwLastSrcIndex)**
       * **[PgmLastSrcIndex](System.DestMgr.AuxDestCol.AuxDest.PgmLastSrcIndex)**
       * **[Name](System.DestMgr.AuxDestCol.AuxDest.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[ToggleMode](System.DestMgr.AuxDestCol.AuxDest.ToggleMode)**
       * **[HdcpMode](System.DestMgr.AuxDestCol.AuxDest.HdcpMode)**
       * **[Source](System.DestMgr.AuxDestCol.AuxDest.Source)**
-        * *(example element in parent array)*
+         (array)
         * **[InputCfgIndex](System.DestMgr.AuxDestCol.AuxDest.Source.InputCfgIndex)**
         * **[StillIndex](System.DestMgr.AuxDestCol.AuxDest.Source.StillIndex)**
         * **[UserKeyIndex](System.DestMgr.AuxDestCol.AuxDest.Source.UserKeyIndex)**
         * **[Name](System.DestMgr.AuxDestCol.AuxDest.Source.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[SrcType](System.DestMgr.AuxDestCol.AuxDest.Source.SrcType)**
         * **[DestIndex](System.DestMgr.AuxDestCol.AuxDest.Source.DestIndex)**
         * **[AR](System.DestMgr.AuxDestCol.AuxDest.Source.AR)**
         * **[Error](System.DestMgr.AuxDestCol.AuxDest.Source.Error)**
         * **[AOIRect](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect)**
-          * *(example element in parent array)*
+           (array)
           * **[HPos](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect.HPos)**
           * **[VPos](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect.VPos)**
           * **[HSize](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect.HSize)**
           * **[VSize](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect.VSize)**
           * **[AR](System.DestMgr.AuxDestCol.AuxDest.Source.AOIRect.AR)**
         * **[VideoColor](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor)**
-          * *(example element in parent array)*
+           (array)
           * **[Hue](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor.Hue)**
           * **[Sat](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor.Sat)**
           * **[Bright](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor.Bright)**
@@ -201,7 +201,7 @@
           * **[ColorRange](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor.ColorRange)**
           * **[Mono](System.DestMgr.AuxDestCol.AuxDest.Source.VideoColor.Mono)**
       * **[Transition](System.DestMgr.AuxDestCol.AuxDest.Transition)**
-        * *(example element in parent array)*
+         (array)
         * **[TransTime](System.DestMgr.AuxDestCol.AuxDest.Transition.TransTime)**
         * **[TransPos](System.DestMgr.AuxDestCol.AuxDest.Transition.TransPos)**
         * **[TransCurve](System.DestMgr.AuxDestCol.AuxDest.Transition.TransCurve)**
@@ -212,11 +212,11 @@
         * **[AutoTransInProg](System.DestMgr.AuxDestCol.AuxDest.Transition.AutoTransInProg)**
         * **[TransInProg](System.DestMgr.AuxDestCol.AuxDest.Transition.TransInProg)**
       * **[VideoFormat](System.DestMgr.AuxDestCol.AuxDest.VideoFormat)**
-        * *(example element in parent array)*
+         (array)
         * **[Name](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[HFreq](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.HFreq)**
-          * *(example element in parent array)*
+           (array)
         * **[HSync](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.HSync)**
         * **[HActive](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.HActive)**
         * **[HFP](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.HFP)**
@@ -227,25 +227,25 @@
         * **[VFP](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VFP)**
         * **[VTotal](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VTotal)**
         * **[PixelClk](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.PixelClk)**
-          * *(example element in parent array)*
+           (array)
         * **[HSP](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.HSP)**
         * **[VSP](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VSP)**
         * **[AR](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.AR)**
         * **[Interlaced](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.Interlaced)**
-          * *(example element in parent array)*
+           (array)
         * **[VFType](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VFType)**
         * **[VFEnum](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VFEnum)**
         * **[VFStdFrom](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VFStdFrom)**
         * **[VFStdNum](System.DestMgr.AuxDestCol.AuxDest.VideoFormat.VFStdNum)**
-          * *(example element in parent array)*
+           (array)
   * **[ScreenDestCol](System.DestMgr.ScreenDestCol)**
-    * *(example element in parent array)*
+     (array)
     * **[ScreenDest](System.DestMgr.ScreenDestCol.ScreenDest)**
-      * *(example element in parent array)*
+       (array)
       * **[IsActive](System.DestMgr.ScreenDestCol.ScreenDest.IsActive)**
       * **[CurrBGLyr](System.DestMgr.ScreenDestCol.ScreenDest.CurrBGLyr)**
       * **[Name](System.DestMgr.ScreenDestCol.ScreenDest.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[ToggleMode](System.DestMgr.ScreenDestCol.ScreenDest.ToggleMode)**
       * **[HdcpMode](System.DestMgr.ScreenDestCol.ScreenDest.HdcpMode)**
       * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.HSize)**
@@ -254,18 +254,18 @@
       * **[VDimension](System.DestMgr.ScreenDestCol.ScreenDest.VDimension)**
       * **[AvlSclr](System.DestMgr.ScreenDestCol.ScreenDest.AvlSclr)**
       * **[BGLyr](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr)**
-        * *(example element in parent array)*
+         (array)
         * **[LastBGSourceIndex](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.LastBGSourceIndex)**
         * **[BGShowMatte](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.BGShowMatte)**
         * **[Name](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[BGColor](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.BGColor)**
-          * *(example element in parent array)*
+           (array)
           * **[Red](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.BGColor.Red)**
           * **[Green](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.BGColor.Green)**
           * **[Blue](System.DestMgr.ScreenDestCol.ScreenDest.BGLyr.BGColor.Blue)**
       * **[Transition](System.DestMgr.ScreenDestCol.ScreenDest.Transition)**
-        * *(example element in parent array)*
+         (array)
         * **[TransTime](System.DestMgr.ScreenDestCol.ScreenDest.Transition.TransTime)**
         * **[TransPos](System.DestMgr.ScreenDestCol.ScreenDest.Transition.TransPos)**
         * **[TransCurve](System.DestMgr.ScreenDestCol.ScreenDest.Transition.TransCurve)**
@@ -276,11 +276,11 @@
         * **[AutoTransInProg](System.DestMgr.ScreenDestCol.ScreenDest.Transition.AutoTransInProg)**
         * **[TransInProg](System.DestMgr.ScreenDestCol.ScreenDest.Transition.TransInProg)**
       * **[VideoFormat](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat)**
-        * *(example element in parent array)*
+         (array)
         * **[Name](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[HFreq](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.HFreq)**
-          * *(example element in parent array)*
+           (array)
         * **[HSync](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.HSync)**
         * **[HActive](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.HActive)**
         * **[HFP](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.HFP)**
@@ -291,30 +291,30 @@
         * **[VFP](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VFP)**
         * **[VTotal](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VTotal)**
         * **[PixelClk](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.PixelClk)**
-          * *(example element in parent array)*
+           (array)
         * **[HSP](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.HSP)**
         * **[VSP](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VSP)**
         * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.AR)**
         * **[Interlaced](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.Interlaced)**
-          * *(example element in parent array)*
+           (array)
         * **[VFType](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VFType)**
         * **[VFEnum](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VFEnum)**
         * **[VFStdFrom](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VFStdFrom)**
         * **[VFStdNum](System.DestMgr.ScreenDestCol.ScreenDest.VideoFormat.VFStdNum)**
-          * *(example element in parent array)*
+           (array)
       * **[DestOutMapCol](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol)**
-        * *(example element in parent array)*
+         (array)
         * **[DestOutMap](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap)**
-          * *(example element in parent array)*
+           (array)
           * **[OutCfgIndex](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap.OutCfgIndex)**
           * **[CanvasIndex](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap.CanvasIndex)**
           * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap.HPos)**
           * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap.VPos)**
           * **[Error](System.DestMgr.ScreenDestCol.ScreenDest.DestOutMapCol.DestOutMap.Error)**
       * **[LayerCollection](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection)**
-        * *(example element in parent array)*
+         (array)
         * **[Layer](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer)**
-          * *(example element in parent array)*
+           (array)
           * **[PgmMode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.PgmMode)**
           * **[PvwMode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.PvwMode)**
           * **[SrcSwitch](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.SrcSwitch)**
@@ -322,35 +322,35 @@
           * **[LastSrcIdx](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LastSrcIdx)**
           * **[LastUserKeyIdx](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LastUserKeyIdx)**
           * **[Name](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.Name)**
-            * *(example element in parent array)*
+             (array)
           * **[Error](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.Error)**
           * **[LayerCfg](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg)**
-            * *(example element in parent array)*
+             (array)
             * **[LayerMode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerMode)**
             * **[NumOfStates](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.NumOfStates)**
             * **[ActiveState](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.ActiveState)**
             * **[UseEfxColor](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.UseEfxColor)**
             * **[FrzMode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.FrzMode)**
             * **[Source](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source)**
-              * *(example element in parent array)*
+               (array)
               * **[InputCfgIndex](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.InputCfgIndex)**
               * **[StillIndex](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.StillIndex)**
               * **[UserKeyIndex](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.UserKeyIndex)**
               * **[Name](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.Name)**
-                * *(example element in parent array)*
+                 (array)
               * **[SrcType](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.SrcType)**
               * **[DestIndex](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.DestIndex)**
               * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AR)**
               * **[Error](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.Error)**
               * **[AOIRect](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect)**
-                * *(example element in parent array)*
+                 (array)
                 * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect.HPos)**
                 * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect.VPos)**
                 * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect.HSize)**
                 * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect.VSize)**
                 * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.AOIRect.AR)**
               * **[VideoColor](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor)**
-                * *(example element in parent array)*
+                 (array)
                 * **[Hue](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor.Hue)**
                 * **[Sat](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor.Sat)**
                 * **[Bright](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor.Bright)**
@@ -367,90 +367,90 @@
                 * **[ColorRange](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor.ColorRange)**
                 * **[Mono](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Source.VideoColor.Mono)**
             * **[LayerState](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState)**
-              * *(example element in parent array)*
+               (array)
               * **[Flip](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Flip)**
               * **[StrobeMode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.StrobeMode)**
               * **[StrobeInt](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.StrobeInt)**
               * **[Key](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key)**
-                * *(example element in parent array)*
+                 (array)
                 * **[KeyType](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.KeyType)**
                 * **[Clip](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Clip)**
                 * **[Gain](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Gain)**
                 * **[Opacity](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Opacity)**
                 * **[FillType](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.FillType)**
                 * **[Color](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Color)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[Red](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Color.Red)**
                   * **[Green](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Color.Green)**
                   * **[Blue](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.Key.Color.Blue)**
               * **[PIP](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP)**
-                * *(example element in parent array)*
+                 (array)
                 * **[Border](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[UnitType](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.UnitType)**
                   * **[BrdrPixel](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.BrdrPixel)**
                   * **[BrdrPercent](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.BrdrPercent)**
                   * **[BrdrTyp](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.BrdrTyp)**
                   * **[Color](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.Color)**
-                    * *(example element in parent array)*
+                     (array)
                     * **[Red](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.Color.Red)**
                     * **[Green](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.Color.Green)**
                     * **[Blue](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Border.Color.Blue)**
                 * **[Shadow](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[Mode](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Mode)**
                   * **[Opacity](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Opacity)**
                   * **[EdgeWidth](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.EdgeWidth)**
                   * **[Rect](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect)**
-                    * *(example element in parent array)*
+                     (array)
                     * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect.HPos)**
                     * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect.VPos)**
                     * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect.HSize)**
                     * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect.VSize)**
                     * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Rect.AR)**
                   * **[Color](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Color)**
-                    * *(example element in parent array)*
+                     (array)
                     * **[Red](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Color.Red)**
                     * **[Green](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Color.Green)**
                     * **[Blue](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.PIP.Shadow.Color.Blue)**
               * **[WinAdjust](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust)**
-                * *(example element in parent array)*
+                 (array)
                 * **[IWIN](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN.HPos)**
                   * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN.VPos)**
                   * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN.HSize)**
                   * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN.VSize)**
                   * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.IWIN.AR)**
                 * **[Mask](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.Mask)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[Left](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.Mask.Left)**
                   * **[Right](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.Mask.Right)**
                   * **[Top](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.Mask.Top)**
                   * **[Bottom](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.Mask.Bottom)**
                 * **[OWIN](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN.HPos)**
                   * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN.VPos)**
                   * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN.HSize)**
                   * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN.VSize)**
                   * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.OWIN.AR)**
                 * **[PostMaskIWIN](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN.AR)**
                   * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN.HPos)**
                   * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN.VPos)**
                   * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN.HSize)**
                   * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskIWIN.VSize)**
                 * **[PostMaskOWIN](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN)**
-                  * *(example element in parent array)*
+                   (array)
                   * **[AR](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN.AR)**
                   * **[HPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN.HPos)**
                   * **[VPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN.VPos)**
                   * **[HSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN.HSize)**
                   * **[VSize](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.WinAdjust.PostMaskOWIN.VSize)**
               * **[VideoColor](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor)**
-                * *(example element in parent array)*
+                 (array)
                 * **[Hue](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor.Hue)**
                 * **[Sat](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor.Sat)**
                 * **[Bright](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor.Bright)**
@@ -467,7 +467,7 @@
                 * **[ColorRange](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor.ColorRange)**
                 * **[Mono](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.LayerState.VideoColor.Mono)**
             * **[Transition](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition)**
-              * *(example element in parent array)*
+               (array)
               * **[TransTime](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition.TransTime)**
               * **[TransPos](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition.TransPos)**
               * **[TransCurve](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition.TransCurve)**
@@ -478,51 +478,51 @@
               * **[AutoTransInProg](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition.AutoTransInProg)**
               * **[TransInProg](System.DestMgr.ScreenDestCol.ScreenDest.LayerCollection.Layer.LayerCfg.Transition.TransInProg)**
       * **[MixerCollection](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection)**
-        * *(example element in parent array)*
+         (array)
         * **[Mixer](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer)**
-          * *(example element in parent array)*
+           (array)
           * **[LayerAIndex](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer.LayerAIndex)**
           * **[SplitMode](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer.SplitMode)**
           * **[JoinMode](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer.JoinMode)**
           * **[ToggleMode](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer.ToggleMode)**
           * **[Error](System.DestMgr.ScreenDestCol.ScreenDest.MixerCollection.Mixer.Error)**
 * **[Genlock](System.Genlock)**
-  * *(example element in parent array)*
+   (array)
   * **[LockSrc](System.Genlock.LockSrc)**
   * **[OutHPhase](System.Genlock.OutHPhase)**
   * **[OutVPhase](System.Genlock.OutVPhase)**
   * **[LockMode](System.Genlock.LockMode)**
-    * *(example element in parent array)*
+     (array)
   * **[Locked](System.Genlock.Locked)**
   * **[VFreq](System.Genlock.VFreq)**
 * **[StillMgr](System.StillMgr)**
-  * *(example element in parent array)*
+   (array)
   * **[Error](System.StillMgr.Error)**
   * **[Loading](System.StillMgr.Loading)**
 * **[OutCfgMgr](System.OutCfgMgr)**
-  * *(example element in parent array)*
+   (array)
   * **[OutputCfg](System.OutCfgMgr.OutputCfg)**
-    * *(example element in parent array)*
+     (array)
     * **[Name](System.OutCfgMgr.OutputCfg.Name)**
-      * *(example element in parent array)*
+       (array)
     * **[AutoConfigStatus](System.OutCfgMgr.OutputCfg.AutoConfigStatus)**
     * **[Conn](System.OutCfgMgr.OutputCfg.Conn)**
-      * *(example element in parent array)*
+       (array)
       * **[SyncPol](System.OutCfgMgr.OutputCfg.Conn.SyncPol)**
       * **[BitDepth](System.OutCfgMgr.OutputCfg.Conn.BitDepth)**
       * **[SampleMode](System.OutCfgMgr.OutputCfg.Conn.SampleMode)**
     * **[Config](System.OutCfgMgr.OutputCfg.Config)**
-      * *(example element in parent array)*
+       (array)
       * **[Name](System.OutCfgMgr.OutputCfg.Config.Name)**
-        * *(example element in parent array)*
+         (array)
       * **[Owner](System.OutCfgMgr.OutputCfg.Config.Owner)**
-        * *(example element in parent array)*
+         (array)
       * **[Contact](System.OutCfgMgr.OutputCfg.Config.Contact)**
-        * *(example element in parent array)*
+         (array)
       * **[ConnMapOrient](System.OutCfgMgr.OutputCfg.Config.ConnMapOrient)**
       * **[ConfigStatus](System.OutCfgMgr.OutputCfg.Config.ConfigStatus)**
       * **[ConnMap](System.OutCfgMgr.OutputCfg.Config.ConnMap)**
-        * *(example element in parent array)*
+         (array)
         * **[InUse](System.OutCfgMgr.OutputCfg.Config.ConnMap.InUse)**
         * **[VPID](System.OutCfgMgr.OutputCfg.Config.ConnMap.VPID)**
         * **[CardType](System.OutCfgMgr.OutputCfg.Config.ConnMap.CardType)**
@@ -532,11 +532,11 @@
         * **[SlotIndex](System.OutCfgMgr.OutputCfg.Config.ConnMap.SlotIndex)**
         * **[Error](System.OutCfgMgr.OutputCfg.Config.ConnMap.Error)**
       * **[VideoFormat](System.OutCfgMgr.OutputCfg.Config.VideoFormat)**
-        * *(example element in parent array)*
+         (array)
         * **[Name](System.OutCfgMgr.OutputCfg.Config.VideoFormat.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[HFreq](System.OutCfgMgr.OutputCfg.Config.VideoFormat.HFreq)**
-          * *(example element in parent array)*
+           (array)
         * **[HSync](System.OutCfgMgr.OutputCfg.Config.VideoFormat.HSync)**
         * **[HActive](System.OutCfgMgr.OutputCfg.Config.VideoFormat.HActive)**
         * **[HFP](System.OutCfgMgr.OutputCfg.Config.VideoFormat.HFP)**
@@ -547,48 +547,48 @@
         * **[VFP](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VFP)**
         * **[VTotal](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VTotal)**
         * **[PixelClk](System.OutCfgMgr.OutputCfg.Config.VideoFormat.PixelClk)**
-          * *(example element in parent array)*
+           (array)
         * **[HSP](System.OutCfgMgr.OutputCfg.Config.VideoFormat.HSP)**
         * **[VSP](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VSP)**
         * **[AR](System.OutCfgMgr.OutputCfg.Config.VideoFormat.AR)**
         * **[Interlaced](System.OutCfgMgr.OutputCfg.Config.VideoFormat.Interlaced)**
-          * *(example element in parent array)*
+           (array)
         * **[VFType](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VFType)**
         * **[VFEnum](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VFEnum)**
         * **[VFStdFrom](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VFStdFrom)**
         * **[VFStdNum](System.OutCfgMgr.OutputCfg.Config.VideoFormat.VFStdNum)**
-          * *(example element in parent array)*
+           (array)
     * **[OutputAOI](System.OutCfgMgr.OutputCfg.OutputAOI)**
-      * *(example element in parent array)*
+       (array)
       * **[AOIRect](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect)**
-        * *(example element in parent array)*
+         (array)
         * **[HPos](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect.HPos)**
         * **[VPos](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect.VPos)**
         * **[HSize](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect.HSize)**
         * **[VSize](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect.VSize)**
         * **[AR](System.OutCfgMgr.OutputCfg.OutputAOI.AOIRect.AR)**
       * **[RasterBox](System.OutCfgMgr.OutputCfg.OutputAOI.RasterBox)**
-        * *(example element in parent array)*
+         (array)
         * **[Mode](System.OutCfgMgr.OutputCfg.OutputAOI.RasterBox.Mode)**
       * **[TestPattern](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern)**
-        * *(example element in parent array)*
+         (array)
         * **[TestPatternMode](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.TestPatternMode)**
         * **[DiagMotion](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.DiagMotion)**
         * **[Color](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.Color)**
-          * *(example element in parent array)*
+           (array)
           * **[Red](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.Color.Red)**
           * **[Green](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.Color.Green)**
           * **[Blue](System.OutCfgMgr.OutputCfg.OutputAOI.TestPattern.Color.Blue)**
     * **[RasterBox](System.OutCfgMgr.OutputCfg.RasterBox)**
-      * *(example element in parent array)*
+       (array)
       * **[Mode](System.OutCfgMgr.OutputCfg.RasterBox.Mode)**
     * **[Feathering](System.OutCfgMgr.OutputCfg.Feathering)**
-      * *(example element in parent array)*
+       (array)
       * **[Mode](System.OutCfgMgr.OutputCfg.Feathering.Mode)**
       * **[Gamma](System.OutCfgMgr.OutputCfg.Feathering.Gamma)**
       * **[EdgeWidth](System.OutCfgMgr.OutputCfg.Feathering.EdgeWidth)**
     * **[VideoColor](System.OutCfgMgr.OutputCfg.VideoColor)**
-      * *(example element in parent array)*
+       (array)
       * **[Hue](System.OutCfgMgr.OutputCfg.VideoColor.Hue)**
       * **[Sat](System.OutCfgMgr.OutputCfg.VideoColor.Sat)**
       * **[Bright](System.OutCfgMgr.OutputCfg.VideoColor.Bright)**
@@ -605,185 +605,185 @@
       * **[ColorRange](System.OutCfgMgr.OutputCfg.VideoColor.ColorRange)**
       * **[Mono](System.OutCfgMgr.OutputCfg.VideoColor.Mono)**
     * **[TestPattern](System.OutCfgMgr.OutputCfg.TestPattern)**
-      * *(example element in parent array)*
+       (array)
       * **[TestPatternMode](System.OutCfgMgr.OutputCfg.TestPattern.TestPatternMode)**
       * **[DiagMotion](System.OutCfgMgr.OutputCfg.TestPattern.DiagMotion)**
       * **[Color](System.OutCfgMgr.OutputCfg.TestPattern.Color)**
-        * *(example element in parent array)*
+         (array)
         * **[Red](System.OutCfgMgr.OutputCfg.TestPattern.Color.Red)**
         * **[Green](System.OutCfgMgr.OutputCfg.TestPattern.Color.Green)**
         * **[Blue](System.OutCfgMgr.OutputCfg.TestPattern.Color.Blue)**
 * **[PresetMgr](System.PresetMgr)**
-  * *(example element in parent array)*
+   (array)
   * **[LastRecall](System.PresetMgr.LastRecall)**
-    * *(example element in parent array)*
+     (array)
   * **[Preset](System.PresetMgr.Preset)**
-    * *(example element in parent array)*
+     (array)
     * **[Name](System.PresetMgr.Preset.Name)**
-      * *(example element in parent array)*
+       (array)
     * **[LockMode](System.PresetMgr.Preset.LockMode)**
-      * *(example element in parent array)*
+       (array)
     * **[presetSno](System.PresetMgr.Preset.presetSno)**
-      * *(example element in parent array)*
+       (array)
 * **[SystemTime](System.SystemTime)**
-  * *(example element in parent array)*
+   (array)
   * **[Hours](System.SystemTime.Hours)**
   * **[Minutes](System.SystemTime.Minutes)**
   * **[Seconds](System.SystemTime.Seconds)**
 * **[ColorBuckets](System.ColorBuckets)**
-  * *(example element in parent array)*
+   (array)
   * **[Color](System.ColorBuckets.Color)**
-    * *(example element in parent array)*
+     (array)
     * **[Red](System.ColorBuckets.Color.Red)**
     * **[Green](System.ColorBuckets.Color.Green)**
     * **[Blue](System.ColorBuckets.Color.Blue)**
 * **[FrameCollection](System.FrameCollection)**
-  * *(example element in parent array)*
+   (array)
   * **[Frame](System.FrameCollection.Frame)**
-    * *(example element in parent array)*
+     (array)
     * **[FrameType](System.FrameCollection.Frame.FrameType)**
     * **[OpMode](System.FrameCollection.Frame.OpMode)**
     * **[VPID](System.FrameCollection.Frame.VPID)**
     * **[BlackOnInvalid](System.FrameCollection.Frame.BlackOnInvalid)**
     * **[DispBright](System.FrameCollection.Frame.DispBright)**
     * **[Name](System.FrameCollection.Frame.Name)**
-      * *(example element in parent array)*
+       (array)
     * **[Contact](System.FrameCollection.Frame.Contact)**
-      * *(example element in parent array)*
+       (array)
     * **[LockFrontPanel](System.FrameCollection.Frame.LockFrontPanel)**
-      * *(example element in parent array)*
+       (array)
     * **[OSVersion](System.FrameCollection.Frame.OSVersion)**
-      * *(example element in parent array)*
+       (array)
     * **[Version](System.FrameCollection.Frame.Version)**
-      * *(example element in parent array)*
+       (array)
     * **[IsConnected](System.FrameCollection.Frame.IsConnected)**
     * **[Enet](System.FrameCollection.Frame.Enet)**
-      * *(example element in parent array)*
+       (array)
       * **[StaticIP](System.FrameCollection.Frame.Enet.StaticIP)**
-        * *(example element in parent array)*
+         (array)
       * **[StaticMask](System.FrameCollection.Frame.Enet.StaticMask)**
-        * *(example element in parent array)*
+         (array)
       * **[StaticGateway](System.FrameCollection.Frame.Enet.StaticGateway)**
-        * *(example element in parent array)*
+         (array)
       * **[IP](System.FrameCollection.Frame.Enet.IP)**
-        * *(example element in parent array)*
+         (array)
       * **[DhcpMode](System.FrameCollection.Frame.Enet.DhcpMode)**
       * **[Mask](System.FrameCollection.Frame.Enet.Mask)**
-        * *(example element in parent array)*
+         (array)
       * **[Gateway](System.FrameCollection.Frame.Enet.Gateway)**
-        * *(example element in parent array)*
+         (array)
       * **[MacAddress](System.FrameCollection.Frame.Enet.MacAddress)**
-        * *(example element in parent array)*
+         (array)
     * **[Slot](System.FrameCollection.Frame.Slot)**
-      * *(example element in parent array)*
+       (array)
       * **[Card](System.FrameCollection.Frame.Slot.Card)**
-        * *(example element in parent array)*
+         (array)
         * **[CardStatus](System.FrameCollection.Frame.Slot.Card.CardStatus)**
         * **[CardType](System.FrameCollection.Frame.Slot.Card.CardType)**
         * **[CardID](System.FrameCollection.Frame.Slot.Card.CardID)**
-          * *(example element in parent array)*
+           (array)
         * **[CardSim](System.FrameCollection.Frame.Slot.Card.CardSim)**
         * **[SlotIndex](System.FrameCollection.Frame.Slot.Card.SlotIndex)**
         * **[CardExp](System.FrameCollection.Frame.Slot.Card.CardExp)**
-          * *(example element in parent array)*
+           (array)
           * **[LinkConnector](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector)**
-            * *(example element in parent array)*
+             (array)
             * **[Mode](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.Mode)**
             * **[IP](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.IP)**
-              * *(example element in parent array)*
+               (array)
             * **[MacAddress](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.MacAddress)**
-              * *(example element in parent array)*
+               (array)
             * **[Connected](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.Connected)**
             * **[ConnectorIndex](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.ConnectorIndex)**
             * **[SlotIndex](System.FrameCollection.Frame.Slot.Card.CardExp.LinkConnector.SlotIndex)**
     * **[Genlock](System.FrameCollection.Frame.Genlock)**
-      * *(example element in parent array)*
+       (array)
       * **[LockSrc](System.FrameCollection.Frame.Genlock.LockSrc)**
       * **[Locked](System.FrameCollection.Frame.Genlock.Locked)**
     * **[SysCard](System.FrameCollection.Frame.SysCard)**
-      * *(example element in parent array)*
+       (array)
       * **[CardStatus](System.FrameCollection.Frame.SysCard.CardStatus)**
     * **[MultiViewer](System.FrameCollection.Frame.MultiViewer)**
-      * *(example element in parent array)*
+       (array)
       * **[CardStatus](System.FrameCollection.Frame.MultiViewer.CardStatus)**
       * **[LayoutSelect](System.FrameCollection.Frame.MultiViewer.LayoutSelect)**
       * **[MVClock](System.FrameCollection.Frame.MultiViewer.MVClock)**
-        * *(example element in parent array)*
+         (array)
         * **[Name](System.FrameCollection.Frame.MultiViewer.MVClock.Name)**
-          * *(example element in parent array)*
+           (array)
         * **[ClockFormat](System.FrameCollection.Frame.MultiViewer.MVClock.ClockFormat)**
         * **[ClockType](System.FrameCollection.Frame.MultiViewer.MVClock.ClockType)**
         * **[CountRunning](System.FrameCollection.Frame.MultiViewer.MVClock.CountRunning)**
-          * *(example element in parent array)*
+           (array)
         * **[BGColor](System.FrameCollection.Frame.MultiViewer.MVClock.BGColor)**
-          * *(example element in parent array)*
+           (array)
           * **[Red](System.FrameCollection.Frame.MultiViewer.MVClock.BGColor.Red)**
           * **[Green](System.FrameCollection.Frame.MultiViewer.MVClock.BGColor.Green)**
           * **[Blue](System.FrameCollection.Frame.MultiViewer.MVClock.BGColor.Blue)**
         * **[UpStopTime](System.FrameCollection.Frame.MultiViewer.MVClock.UpStopTime)**
-          * *(example element in parent array)*
+           (array)
           * **[Hours](System.FrameCollection.Frame.MultiViewer.MVClock.UpStopTime.Hours)**
           * **[Minutes](System.FrameCollection.Frame.MultiViewer.MVClock.UpStopTime.Minutes)**
           * **[Seconds](System.FrameCollection.Frame.MultiViewer.MVClock.UpStopTime.Seconds)**
         * **[DownStartTime](System.FrameCollection.Frame.MultiViewer.MVClock.DownStartTime)**
-          * *(example element in parent array)*
+           (array)
           * **[Hours](System.FrameCollection.Frame.MultiViewer.MVClock.DownStartTime.Hours)**
           * **[Minutes](System.FrameCollection.Frame.MultiViewer.MVClock.DownStartTime.Minutes)**
           * **[Seconds](System.FrameCollection.Frame.MultiViewer.MVClock.DownStartTime.Seconds)**
         * **[ClockOffsetTime](System.FrameCollection.Frame.MultiViewer.MVClock.ClockOffsetTime)**
-          * *(example element in parent array)*
+           (array)
           * **[Hours](System.FrameCollection.Frame.MultiViewer.MVClock.ClockOffsetTime.Hours)**
           * **[Minutes](System.FrameCollection.Frame.MultiViewer.MVClock.ClockOffsetTime.Minutes)**
           * **[Seconds](System.FrameCollection.Frame.MultiViewer.MVClock.ClockOffsetTime.Seconds)**
       * **[MVLayout](System.FrameCollection.Frame.MultiViewer.MVLayout)**
-        * *(example element in parent array)*
+         (array)
         * **[MVDestCollection](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection)**
-          * *(example element in parent array)*
+           (array)
           * **[MVDest](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest)**
-            * *(example element in parent array)*
+             (array)
             * **[OutCfgIndex](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.OutCfgIndex)**
             * **[Name](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.Name)**
-              * *(example element in parent array)*
+               (array)
             * **[SourcePvwWinIndex](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.SourcePvwWinIndex)**
             * **[BGColor](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BGColor)**
-              * *(example element in parent array)*
+               (array)
               * **[Red](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BGColor.Red)**
               * **[Green](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BGColor.Green)**
               * **[Blue](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BGColor.Blue)**
             * **[UMDColor](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.UMDColor)**
-              * *(example element in parent array)*
+               (array)
               * **[Red](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.UMDColor.Red)**
               * **[Green](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.UMDColor.Green)**
               * **[Blue](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.UMDColor.Blue)**
             * **[BorderColor](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BorderColor)**
-              * *(example element in parent array)*
+               (array)
               * **[Red](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BorderColor.Red)**
               * **[Green](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BorderColor.Green)**
               * **[Blue](System.FrameCollection.Frame.MultiViewer.MVLayout.MVDestCollection.MVDest.BorderColor.Blue)**
       * **[MVOutputCfgCollection](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection)**
-        * *(example element in parent array)*
+         (array)
         * **[OutputCfg](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg)**
-          * *(example element in parent array)*
+           (array)
           * **[Name](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Name)**
-            * *(example element in parent array)*
+             (array)
           * **[AutoConfigStatus](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.AutoConfigStatus)**
           * **[Conn](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Conn)**
-            * *(example element in parent array)*
+             (array)
             * **[SyncPol](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Conn.SyncPol)**
             * **[BitDepth](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Conn.BitDepth)**
             * **[SampleMode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Conn.SampleMode)**
           * **[Config](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config)**
-            * *(example element in parent array)*
+             (array)
             * **[Name](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.Name)**
-              * *(example element in parent array)*
+               (array)
             * **[Owner](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.Owner)**
-              * *(example element in parent array)*
+               (array)
             * **[Contact](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.Contact)**
-              * *(example element in parent array)*
+               (array)
             * **[ConnMapOrient](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMapOrient)**
             * **[ConfigStatus](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConfigStatus)**
             * **[ConnMap](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap)**
-              * *(example element in parent array)*
+               (array)
               * **[InUse](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap.InUse)**
               * **[VPID](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap.VPID)**
               * **[CardType](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap.CardType)**
@@ -793,11 +793,11 @@
               * **[SlotIndex](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap.SlotIndex)**
               * **[Error](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.ConnMap.Error)**
             * **[VideoFormat](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat)**
-              * *(example element in parent array)*
+               (array)
               * **[Name](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.Name)**
-                * *(example element in parent array)*
+                 (array)
               * **[HFreq](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.HFreq)**
-                * *(example element in parent array)*
+                 (array)
               * **[HSync](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.HSync)**
               * **[HActive](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.HActive)**
               * **[HFP](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.HFP)**
@@ -808,48 +808,48 @@
               * **[VFP](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VFP)**
               * **[VTotal](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VTotal)**
               * **[PixelClk](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.PixelClk)**
-                * *(example element in parent array)*
+                 (array)
               * **[HSP](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.HSP)**
               * **[VSP](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VSP)**
               * **[AR](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.AR)**
               * **[Interlaced](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.Interlaced)**
-                * *(example element in parent array)*
+                 (array)
               * **[VFType](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VFType)**
               * **[VFEnum](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VFEnum)**
               * **[VFStdFrom](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VFStdFrom)**
               * **[VFStdNum](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Config.VideoFormat.VFStdNum)**
-                * *(example element in parent array)*
+                 (array)
           * **[OutputAOI](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI)**
-            * *(example element in parent array)*
+             (array)
             * **[AOIRect](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect)**
-              * *(example element in parent array)*
+               (array)
               * **[HPos](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect.HPos)**
               * **[VPos](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect.VPos)**
               * **[HSize](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect.HSize)**
               * **[VSize](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect.VSize)**
               * **[AR](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.AOIRect.AR)**
             * **[RasterBox](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.RasterBox)**
-              * *(example element in parent array)*
+               (array)
               * **[Mode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.RasterBox.Mode)**
             * **[TestPattern](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern)**
-              * *(example element in parent array)*
+               (array)
               * **[TestPatternMode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.TestPatternMode)**
               * **[DiagMotion](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.DiagMotion)**
               * **[Color](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.Color)**
-                * *(example element in parent array)*
+                 (array)
                 * **[Red](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.Color.Red)**
                 * **[Green](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.Color.Green)**
                 * **[Blue](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.OutputAOI.TestPattern.Color.Blue)**
           * **[RasterBox](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.RasterBox)**
-            * *(example element in parent array)*
+             (array)
             * **[Mode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.RasterBox.Mode)**
           * **[Feathering](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Feathering)**
-            * *(example element in parent array)*
+             (array)
             * **[Mode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Feathering.Mode)**
             * **[Gamma](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Feathering.Gamma)**
             * **[EdgeWidth](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.Feathering.EdgeWidth)**
           * **[VideoColor](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor)**
-            * *(example element in parent array)*
+             (array)
             * **[Hue](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor.Hue)**
             * **[Sat](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor.Sat)**
             * **[Bright](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor.Bright)**
@@ -866,15 +866,15 @@
             * **[ColorRange](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor.ColorRange)**
             * **[Mono](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.VideoColor.Mono)**
           * **[TestPattern](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern)**
-            * *(example element in parent array)*
+             (array)
             * **[TestPatternMode](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.TestPatternMode)**
             * **[DiagMotion](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.DiagMotion)**
             * **[Color](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.Color)**
-              * *(example element in parent array)*
+               (array)
               * **[Red](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.Color.Red)**
               * **[Green](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.Color.Green)**
               * **[Blue](System.FrameCollection.Frame.MultiViewer.MVOutputCfgCollection.OutputCfg.TestPattern.Color.Blue)**
 * **[XMLType](System.XMLType)**
-  * *(example element in parent array)*
+   (array)
 * **[Resp](System.Resp)**
-  * *(example element in parent array)*
+   (array)
