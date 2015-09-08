@@ -1,4 +1,4 @@
-# E2 VP XML API Structure
+# E2 XML API Structure
 
 **[System](System)**
 * **[NumOfVp](System.NumOfVp)**
